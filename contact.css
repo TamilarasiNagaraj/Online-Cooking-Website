@@ -1,0 +1,124 @@
+
+/* SECTION */
+.contact {
+  width: 100%;
+  height: 100vh;
+  background: url("Images/contact.jpg") center/cover no-repeat;
+  position: relative;
+  min-height: 700px;
+  margin-bottom: 0px;
+}
+
+/* DARK OVERLAY */
+.contact-overlay {
+  width: 100%;
+  height: 110%;
+  background: rgba(0,0,0,0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* MAIN CONTAINER */
+.contact-container {
+  width: 75%;
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+/* LEFT INFO */
+.contact-info {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.info-box {
+  background: #fff;
+  padding: 18px 30px;
+  border-radius: 12px;
+  font-size: 25px;
+  font-weight: 700;
+  width: 390px;
+   font-family: 'Poppins', sans-serif;
+}
+
+/* RIGHT FORM */
+.contact-form {
+  width: 420px;
+}
+
+.contact-form h2 {
+  color: #f3efef;
+  font-size: 32px;
+  font-weight: 600;
+  margin-bottom: 25px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 16px 18px;
+  margin-bottom: 18px;
+  border-radius: 12px;
+  border: none;
+   font-family: 'Poppins', sans-serif;
+  font-size: 20px;
+  outline: none;
+  font-weight: 700;
+  color: black;
+}
+
+.contact-form textarea {
+  height: 120px;
+  resize: none;
+}
+
+.contact-form input::placeholder{
+    color: black;
+}
+.contact-form textarea::placeholder{
+    color: black;
+}
+/* BUTTON */
+.submit-btn {
+  background: #1da1ff;
+  color: white;
+  border: none;
+  padding: 14px 40px;
+  font-size: 18px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+/* FIX BODY */
+body {
+  margin: 0;
+}
+
+/* NAVBAR HEIGHT FIX (assume navbar height ~90px) */
+.contact {
+  padding-top: 90px;
+  height: calc(100vh - 90px);
+}
+
+/* TEXT SMOOTH LOOK */
+.contact-form h2 {
+  text-shadow: 0 2px 6px rgba(0,0,0,0.3);
+}
+
+/* INFO BOX SHADOW (MATCH IMAGE) */
+.info-box {
+  box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+}
+
+/* FORM INPUT SHADOW */
+.contact-form input,
+.contact-form textarea {
+  box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+}
+
+/* SUBMIT BUTTON SHADOW */
+.submit-btn {
+  box-shadow: 0 8px 20px rgba(29,161,255,0.5);
+}

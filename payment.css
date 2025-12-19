@@ -1,0 +1,205 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #000;
+  color: #fff;
+  font-family: 'Inter', sans-serif;
+}
+
+.payment-page {
+  width: 100%;
+  min-height: 100vh;
+  padding-top: 40px;
+  padding-left: 80px;
+}
+
+/* PAYMENT TITLE */
+.page-title {
+  text-align: center;
+  font-size: 27px;
+  font-weight: 500;
+  margin-bottom: 40px;
+}
+
+/* PREMIUM ROW */
+.premium-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 14px;
+  margin-left: 160px;
+}
+
+.premium-icon {
+  width: 16px;
+  height: 16px;
+  object-fit: contain;
+}
+
+.premium-text {
+  color: #2da1ff;
+  font-size: 19px;
+  font-weight: 500;
+}
+
+/* CHOOSE TITLE */
+.choose-title {
+  font-family: 'Inika', serif;
+  font-size: 27px;
+  font-weight: 700;
+  margin-bottom: 30px;
+  margin-left: 160px;
+}
+
+/* PLAN CARD */
+.plan-card {
+  width: 820px;
+  padding: 26px 54px;
+  border-radius: 12px;
+  background: linear-gradient(
+    135deg,
+    #6a2ccf 0%,
+    #3b4fa4 40%,
+    #0f6fa0 100%
+  );
+  box-shadow: 0 8px 20px rgba(0,0,0,0.6);
+  margin-left:160px ;
+  height: 200px;
+  border-bottom:1px solid #fff;
+}
+
+/* PLAN ROW */
+.plan-line {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 22px;
+}
+
+.plan-line:last-child {
+  margin-bottom: 0;
+}
+
+.plan-name {
+  font-family: 'Inika', serif;
+  font-size: 25px;
+  letter-spacing: 0.5px;
+}
+
+.plan-price {
+  font-size: 25px;
+  font-weight: 500;
+}
+.plan-section1{
+ 
+  width: 100%;
+  min-height: 100vh;
+  background: #000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Inter', sans-serif;
+  color: #fff;
+  line-height: 3;
+  margin-top: -260px;
+}
+.pay-method-section {
+  margin-top: 80px;
+  color: #fff;
+  margin-left: 260px;
+}
+
+/* TITLE */
+.pay-title {
+  font-family: 'Inika', serif;
+  font-size: 29px;
+  margin-bottom: 30px;
+}
+
+/* GRADIENT CARD */
+.pay-card {
+  width: 760px;
+  padding: 30px;
+  border-radius: 14px;
+  background: linear-gradient(
+    180deg,
+    #ff8a2b 0%,
+    #d26ac2 50%,
+    #8a3cff 100%
+  );
+}
+
+/* PAYMENT ROW */
+.pay-row {
+  background: #fff;
+  border-radius: 10px;
+  padding: 16px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+.pay-row:last-child {
+  margin-bottom: 0;
+}
+
+.pay-left {
+  display: flex;
+  align-items: center;
+  gap: 18px;           /* ⬅ more space */
+  min-width: 280px;   /* ⬅ keeps alignment perfect */
+}
+
+.pay-left span {
+  color: #333;
+  font-size: 18px;
+  font-weight: 500;
+}
+
+/* LOGOS */
+.pay-logo {
+  height: 44px;        /* ⬅ increased from 34px */
+  width: auto;
+}
+
+.pay-logo.visa {
+  height: 36px;
+ 
+}
+
+.upi-text {
+  font-weight: 600;
+}
+
+/* CHECK ICON */
+.check-box {
+  width: 22px;
+  height: 22px;
+  background: #000;
+  color: #fff;
+  border-radius: 4px;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* CONTINUE BUTTON */
+.continue-btn {
+  margin-top: 50px;
+  width: 360px;
+  height: 70px;
+  background: #16b63a;
+  border: none;
+  border-radius: 10px;
+  color: #fff;
+  font-size: 26px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-left: 260px;
+}

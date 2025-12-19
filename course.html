@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Online Cooking Website</title>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Itim&display=swap" rel="stylesheet">
+
+
+  <link rel="stylesheet" href="styles.css">
+   <link rel="stylesheet" href="course.css">
+</head>
+<body class="home">
+
+<header class="navbar">
+  <!-- LOGO -->
+  <div class="logo-box">
+    <img src="Images/logo.png" alt="My Cooking My Style">
+    
+  </div>
+
+  <!-- MENU -->
+  <nav class="nav-links">
+    <a href="home.html">Home</a>
+    <a href="course.html">Courses</a>
+    <a href="blog.html">Blogs</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <!-- ACTIONS -->
+  <div class="nav-actions">
+  <i class="fa-solid fa-cart-shopping"></i>
+
+  <div class="user-circle">
+    <i class="fa-solid fa-user"></i>
+  </div>
+
+  <button class="signin-btn" onclick="window.location.href='signin.html'">Sign In</button>
+</div>
+</header>
+
+<section class="courses-hero">
+  <div class="courses-overlay">
+    <h1>Courses</h1>
+  </div>
+</section>
+<!-- ALL COURSES DETAILS -->
+<section class="all-courses">
+  <h2 class="all-courses-title">All Courses Details</h2>
+
+  <div class="course-details-wrapper">
+    
+    <!-- LEFT IMAGE -->
+    <div class="course-image">
+        <h2 style="padding-bottom: 40px;">Course Details</h1>
+      <img src="Images/🍲👩_🍳 Culinary Adventures Begin_ Master the Art with Cooking Classes in-1.png" alt="Indian Cooking Course">
+    </div>
+<br>
+
+    <!-- RIGHT CONTENT -->
+    <div class="course-info">
+      <h3 class="course-name">Indian Cooking:</h3>
+
+      <select id="courseDuration">
+        <option>Course Duration</option>
+        <option>8 Weeks</option>
+      </select>
+<div class="duration-card" id="durationCard">
+  <h4>Duration :</h4>
+  <div class="duration-row">
+    <span>12 Weeks (3 Months)</span>
+    <button onclick="window.location.href='indiancookingduration.html'">
+      More Details
+    </button>
+  </div>
+</div>
+      <select onclick="window.location.href='courseformat.html'">
+        <option>Course Format</option>
+        <option>Video + Live Sessions</option>
+      </select>
+
+      <select id="teachingLevel">
+        <option>Teaching Level</option>
+        <option>Beginner to Advanced</option>
+      </select>
+<div class="level-card" id="levelCard">
+  <h4>Teaching Levels</h4>
+
+  <ul class="level-list">
+    <li>Beginner</li>
+    <li>Intermediate</li>
+    <li>Advanced</li>
+  </ul>
+
+  <button class="more-btn"
+          onclick="window.location.href='courseformat.html'">
+    More Details
+  </button>
+</div>
+        <select id="alternativesSelect">
+          <option>Alternatives</option>
+          <option>Vegetarian / Non-Vegetarian</option>
+        </select>
+<div class="alt-card" id="altCard">
+  <h4>Alternatives Details</h4>
+
+  <ul class="alt-list">
+    <li>Video lessons,</li>
+    <li>downloadable recipes,</li>
+    <li>assignments,</li>
+    <li>Q&amp;A</li>
+  </ul>
+
+  <button class="more-btn"
+          onclick="window.location.href='description.html'">
+    More Details
+  </button>
+</div>
+      <select id="dishesSelect">
+        <option>Including Dishes</option>
+        <option>North & South Indian Recipes</option>
+      </select>
+    </div>
+<div class="dishes-card" id="dishesCard">
+  <h4>Including Dishes</h4>
+
+  <ul class="dishes-list">
+    <li>Everyday Meals</li>
+    <li>Regional Indian Specialties</li>
+    <li>Street Food Favorites</li>
+    <li>Festive &amp; Special Occasion Dishes</li>
+    <li>Snacks &amp; Appetizers</li>
+    <li>Indian Sweets &amp; Desserts</li>
+    <li>Modern &amp; Fusion Indian Dishes</li>
+  </ul>
+
+  <button class="more-btn"
+          onclick="window.location.href='dishes.html'">
+    More Details
+  </button>
+</div>
+  </div>
+</section>
+<!-- ITALIAN COOKING DETAILS -->
+<section class="all-courses italian-course">
+  <div class="course-details-wrapper reverse">
+
+    <!-- LEFT CONTENT -->
+    <div class="course-info">
+      <h3 class="course-name">Italian Cooking</h3>
+
+      <select>
+        <option>Course Duration</option>
+        <option>6 Weeks</option>
+      </select>
+
+      <select>
+        <option>Course Format</option>
+        <option>Video + Live Sessions</option>
+      </select>
+
+      <select>
+        <option>Teaching Level</option>
+        <option>Beginner to Intermediate</option>
+      </select>
+
+      <select>
+        <option>Alternatives</option>
+        <option>Vegetarian / Non-Vegetarian</option>
+      </select>
+
+      <select>
+        <option>Including Dishes</option>
+        <option>Pasta, Pizza, Risotto, Desserts</option>
+      </select>
+    </div>
+<br>
+    <!-- RIGHT IMAGE -->
+    <div class="course-image">
+      <img src="Images/Fotografia gastronómica - ALEJANDRO POSADA.png" alt="Italian Cooking Course">
+    </div>
+
+  </div>
+</section>
+<!-- CHINESE & ASIAN COOKING DETAILS -->
+<section class="all-courses asian-course">
+  <div class="course-details-wrapper">
+
+    <!-- LEFT IMAGE -->
+    <div class="course-image">
+      <img src="Images/610474b1e2932ec4839e912416c118b47dcdc71b.jpg" alt="Chinese & Asian Cooking Course">
+    </div>
+<br>
+    <!-- RIGHT CONTENT -->
+    <div class="course-info">
+      <h3 class="course-name">Chinese & Asian Cooking</h3>
+
+      <select>
+        <option>Course Duration</option>
+        <option>6 Weeks</option>
+      </select>
+
+      <select>
+        <option>Course Format</option>
+        <option>Video + Live Sessions</option>
+      </select>
+
+      <select>
+        <option>Teaching Level</option>
+        <option>Beginner to Advanced</option>
+      </select>
+
+      <select>
+        <option>Alternatives</option>
+        <option>Vegetarian / Non-Vegetarian</option>
+      </select>
+
+      <select>
+        <option>Including Dishes</option>
+        <option>Sushi, Noodles, Stir-fry, Dumplings</option>
+      </select>
+    </div>
+
+  </div>
+</section>
+<!-- CONTINENTAL COOKING DETAILS -->
+<section class="all-courses continental-course">
+  <div class="course-details-wrapper reverse">
+
+    <!-- LEFT CONTENT -->
+    <div class="course-info">
+      <h3 class="course-name">Continental Cooking</h3>
+
+      <select>
+        <option>Course Duration</option>
+        <option>5 Weeks</option>
+      </select>
+
+      <select>
+        <option>Course Format</option>
+        <option>Video + Live Sessions</option>
+      </select>
+
+      <select>
+        <option>Teaching Level</option>
+        <option>Beginner to Intermediate</option>
+      </select>
+
+      <select>
+        <option>Alternatives</option>
+        <option>Vegetarian / Non-Vegetarian</option>
+      </select>
+
+      <select>
+        <option>Including Dishes</option>
+        <option>Pasta, Grilled Chicken, Salads, Sauces</option>
+      </select>
+    </div>
+<br>
+    <!-- RIGHT IMAGE -->
+    <div class="course-image">
+      <img src="Images/Ярослав.png" alt="Continental Cooking Course">
+    </div>
+
+  </div>
+</section>
+<!-- MEXICAN COOKING DETAILS -->
+<section class="all-courses mexican-course">
+  <div class="course-details-wrapper">
+
+    <!-- LEFT IMAGE -->
+    <div class="course-image">
+      <img src="Images/African Female Chef Cooking in Modern Kitchen with Steaming Pot (HD Culinary Image).png" alt="Mexican Cooking Course">
+    </div>
+<br>
+    <!-- RIGHT CONTENT -->
+    <div class="course-info">
+      <h3 class="course-name">Mexican Cooking</h3>
+
+      <select>
+        <option>Course Duration</option>
+        <option>5 Weeks</option>
+      </select>
+
+      <select>
+        <option>Course Format</option>
+        <option>Video + Live Sessions</option>
+      </select>
+
+      <select>
+        <option>Teaching Level</option>
+        <option>Beginner to Intermediate</option>
+      </select>
+
+      <select>
+        <option>Alternatives</option>
+        <option>Vegetarian / Non-Vegetarian</option>
+      </select>
+
+      <select>
+        <option>Including Dishes</option>
+        <option>Tacos, Burritos, Nachos, Enchiladas</option>
+      </select>
+    </div>
+
+  </div>
+</section>
+<!-- DESSERTS & BAKING DETAILS -->
+<section class="all-courses desserts-course">
+  <div class="course-details-wrapper reverse">
+
+    <!-- LEFT CONTENT -->
+    <div class="course-info">
+      <h3 class="course-name">Desserts &amp; Baking</h3>
+
+      <select>
+        <option>Course Duration</option>
+        <option>4 Weeks</option>
+      </select>
+
+      <select>
+        <option>Course Format</option>
+        <option>Video + Live Sessions</option>
+      </select>
+
+      <select>
+        <option>Teaching Level</option>
+        <option>Beginner to Advanced</option>
+      </select>
+
+      <select>
+        <option>Alternatives</option>
+        <option>Eggless / Vegan Options</option>
+      </select>
+
+      <select>
+        <option>Including Dishes</option>
+        <option>Cakes, Cookies, Pastries, Indian Sweets</option>
+      </select>
+    </div>
+<br>
+    <!-- RIGHT IMAGE -->
+    <div class="course-image">
+      <img src="Images/chef!.png" alt="Desserts and Baking Course">
+    </div>
+
+  </div>
+</section>
+
+<!---->
+<footer class="footer-section">
+  <div class="footer-inner">
+
+    <!-- LOGO -->
+    <div class="footer-logo">
+      <img src="Images/flogo.png" alt="My Cooking My Style">
+    </div>
+
+    <!-- QUICK LINKS -->
+    <div class="footer-col">
+      <h3>Quick Links</h3>
+      <a href="#">Home</a>
+      <a href="#">About Us</a>
+      <a href="#">Explore Classes</a>
+      <a href="#">Pricing</a>
+      <a href="#">Testimonials</a>
+      <a href="#">Contact</a>
+    </div>
+
+    <!-- SUPPORT -->
+    <div class="footer-col">
+      <h3>Support</h3>
+      <a href="#">FAQs</a>
+      <a href="#">Help Center</a>
+      <a href="#">Terms & Conditions</a>
+      <a href="#">Privacy Policy</a>
+    </div>
+
+    <!-- CONTACT -->
+    <div class="footer-col">
+      <h3>Get in Touch</h3>
+      <p>Chennai, Guindy</p>
+      <p>91+3894827403</p>
+      <p>Nazer003@gmail.com</p>
+    </div>
+
+  </div>
+
+  <!-- BOTTOM LINKS -->
+  <div class="footer-bottom">
+    <span>Terms & Service</span>
+    <span>Privacy & Policy</span>
+  </div>
+</footer>
+
+
+<script>
+  const durationSelect = document.getElementById("courseDuration");
+const durationCard = document.getElementById("durationCard");
+
+durationSelect.addEventListener("click", () => {
+  durationCard.style.display = "block";
+});
+
+// optional: hide when clicking outside
+document.addEventListener("click", (e) => {
+  if (!durationSelect.contains(e.target) && !durationCard.contains(e.target)) {
+    durationCard.style.display = "none";
+  }
+});
+
+
+const teachingSelect = document.getElementById("teachingLevel");
+const levelCard = document.getElementById("levelCard");
+
+teachingSelect.addEventListener("click", () => {
+  levelCard.style.display = "block";
+});
+
+// close when clicking outside
+document.addEventListener("click", (e) => {
+  if (!teachingSelect.contains(e.target) && !levelCard.contains(e.target)) {
+    levelCard.style.display = "none";
+  }
+});
+
+const alternativesSelect = document.getElementById("alternativesSelect");
+const altCard = document.getElementById("altCard");
+
+alternativesSelect.addEventListener("click", () => {
+  altCard.style.display = "block";
+});
+
+// close when clicking outside
+document.addEventListener("click", (e) => {
+  if (!alternativesSelect.contains(e.target) && !altCard.contains(e.target)) {
+    altCard.style.display = "none";
+  }
+});
+
+
+const dishesSelect = document.getElementById("dishesSelect");
+const dishesCard = document.getElementById("dishesCard");
+
+dishesSelect.addEventListener("click", () => {
+  dishesCard.style.display = "block";
+});
+
+// close when clicking outside
+document.addEventListener("click", (e) => {
+  if (!dishesSelect.contains(e.target) && !dishesCard.contains(e.target)) {
+    dishesCard.style.display = "none";
+  }
+});
+</script>
+</body>
+</html>

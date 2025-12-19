@@ -1,0 +1,76 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* MAIN SECTION */
+.signin {
+  display: flex;
+  height: 100vh;
+  width: 100%;
+}
+
+/* LEFT IMAGE */
+.signin-left {
+  width: 50%;
+   overflow: hidden;   /* IMPORTANT: hides top part */
+}
+
+.signin-left img {
+   width: 100%;
+  height: 100%;
+  object-fit: cover;
+
+  /* MOVE IMAGE UP to hide head */
+  object-position: center 0%;
+}
+
+/* RIGHT BACKGROUND */
+.signin-right {
+  width: 50%;
+  background: url("Images/9.png") center/cover no-repeat;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 80px;
+}
+
+/* HEADER */
+.signin-right h2 {
+  font-size: 32px;
+  font-weight: 600;
+  margin-bottom: 30px;
+  color: #000;
+  text-align: center;
+}
+
+/* INPUTS */
+.signin-right input {
+  width: 100%;
+  padding: 16px 18px;
+  margin-bottom: 18px;
+  border-radius: 12px;
+  border: none;
+  outline: none;
+  font-size: 16px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+  
+}
+.signin-right input::placeholder{
+    color: black
+}
+/* BUTTON */
+.signin-right button {
+  width: 180px;
+  padding: 14px;
+  background: #1da1ff;
+  color: #fff;
+  border: none;
+  border-radius: 12px;
+  font-size: 18px;
+  cursor: pointer;
+  margin-top: 10px;
+  margin-left: 150px;
+}

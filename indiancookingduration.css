@@ -1,0 +1,54 @@
+/* HERO IMAGE BELOW NAVBAR */
+.hero-image {
+  width: 100%;
+  margin-top: 0;
+}
+body{
+    font-family: 'Poppins', sans-serif;
+}
+.hero-image img {
+  width: 100%;
+  height: 380px;          /* adjust if needed */
+  object-fit: cover;
+  display: block;
+}
+/* COURSE DURATION */
+.course-duration {
+  background: #000;
+  padding: 70px 40px;
+}
+
+.duration-title {
+  text-align: center;
+  font-size: 24px;
+  font-weight: 600;
+  color: #fff;
+  margin-bottom: 50px;
+}
+
+/* WEEK CARD */
+.week-card {
+  background: #fff;
+  
+  max-width: 900px;
+  margin: 0 auto 40px;
+  padding: 26px 34px;
+}
+
+.week-title {
+  color: #ff4d4d; /* red heading */
+  font-size: 17px;
+  font-weight: 600;
+  margin-bottom: 14px;
+}
+
+.week-card ul {
+  padding-left: 20px;
+  line-height: 1.8;
+  font-size: 15px;
+  color: #000;
+}
+
+.week-card li {
+  margin-bottom: 6px;
+}

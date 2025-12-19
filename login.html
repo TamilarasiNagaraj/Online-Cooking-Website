@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Online Cooking Website</title>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Itim&display=swap" rel="stylesheet">
+
+
+  <link rel="stylesheet" href="styles.css">
+  
+  <link rel="stylesheet" href="login.css">
+</head>
+<body class="home">
+
+<header class="navbar">
+  <!-- LOGO -->
+  <div class="logo-box">
+    <img src="Images/logo.png" alt="My Cooking My Style">
+    
+  </div>
+
+  <!-- MENU -->
+  <nav class="nav-links">
+    <a href="home.html">Home</a>
+    <a href="course.html">Courses</a>
+    <a href="blog.html">Blogs</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <!-- ACTIONS -->
+  <div class="nav-actions">
+  <i class="fa-solid fa-cart-shopping"></i>
+
+  <div class="user-circle">
+    <i class="fa-solid fa-user"></i>
+  </div>
+
+  <button class="signin-btn" onclick="window.location.href='signin.html'">Sign In</button>
+</div>
+</header>
+
+<section class="login">
+  <div class="login-box">
+
+    <input type="text" placeholder="Name">
+    <input type="email" placeholder="E-mail">
+    <input type="password" placeholder="Password">
+
+    <button class="login-btn" onclick="window.location.href='home.html'">Login</button>
+
+  </div>
+</section>
+</body>
+</html>

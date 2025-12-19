@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Online Cooking Website</title>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Itim&display=swap" rel="stylesheet">
+
+
+  <link rel="stylesheet" href="styles.css">
+   <link rel="stylesheet" href="courseformat.css">
+</head>
+<body class="home">
+
+<header class="navbar">
+  <!-- LOGO -->
+  <div class="logo-box">
+    <img src="Images/logo.png" alt="My Cooking My Style">
+    
+  </div>
+
+  <!-- MENU -->
+  <nav class="nav-links">
+    <a href="home.html">Home</a>
+    <a href="course.html">Courses</a>
+    <a href="blog.html">Blogs</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <!-- ACTIONS -->
+  <div class="nav-actions">
+  <i class="fa-solid fa-cart-shopping"></i>
+
+  <div class="user-circle">
+    <i class="fa-solid fa-user"></i>
+  </div>
+
+  <button class="signin-btn" onclick="window.location.href='signin.html'">Sign In</button>
+</div>
+</header>
+
+<section class="hero-image">
+  <img src="Images/cd7345b09e7397f4845973ec200bf211a5dd801a.jpg" alt="Cooking Banner">
+</section>
+<section class="course-format">
+  <h2 class="course-title">Indian Cooking Course Format</h2>
+
+  <ul class="course-points">
+    <li>Video Tutorials (HD step-by-step demonstrations).</li>
+    <li>Recipe Cards (printable/downloadable PDFs).</li>
+    <li>Weekly Challenges (cook a dish and submit).</li>
+    <li>Live Sessions (Zoom/Google Meet for Q&amp;A).</li>
+    <li>Community Group (WhatsApp, Discord, or Slack for student sharing).</li>
+  </ul>
+
+  <h3 class="video-heading">
+    1. Video Tutorials (HD step-by-step demonstrations).
+  </h3>
+
+<!-- VIDEO CARD -->
+<div class="video-card">
+  <div class="video-thumb" id="openVideo">
+    <img src="Images/8.png" alt="Chettinad Chicken Curry">
+    <div class="play-btn">
+      <i class="fa-solid fa-play"></i>
+    </div>
+  </div>
+
+  <a href="#" class="video-link">Chettinad Chicken Curry</a>
+</div>
+
+<!-- VIDEO MODAL -->
+<div class="video-modal" id="videoModal">
+  <div class="video-box">
+    <span class="close-btn" id="closeVideo">&times;</span>
+    <iframe width="300" height="315" src="https://www.youtube.com/embed/cODuxAHrhrA?si=rPVZbOw9_US4VYab" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  </div>
+</div>
+
+</section>
+
+<!-- RECIPE CARDS SECTION -->
+<section class="recipe-cards-section">
+  <h3 class="recipe-heading">
+    2. Recipe Cards (printable/downloadable PDFs).
+  </h3>
+
+  <div class="recipe-cards-row">
+    <div class="recipe-card">
+      <img src="Images/42 Perfect Cookbook Templates [+Recipe Book & Recipe Cards].png" alt="Chicken Curry Recipe Card">
+    </div>
+
+    <div class="recipe-card">
+      <img src="Images/Minimalist Cookbook Template - Template Temple (1).png" alt="Salad Recipe Card">
+    </div>
+
+    <div class="recipe-card">
+      <img src="Images/42 Perfect Cookbook Templates [+Recipe Book & Recipe Cards] (1).png" alt="Strawberry Smoothie Recipe Card">
+    </div>
+  </div>
+</section>
+
+<!-- WEEKLY CHALLENGES -->
+<section class="weekly-section">
+  <h3 class="section-heading">
+    3. Weekly Challenges (cook a dish and submit).
+  </h3>
+
+  <ul class="weekly-list">
+    <li>Week 1: Introduction + Spice Mastery</li>
+    <li>Week 2: Indian Basics (Rice, Dal, Roti)</li>
+    <li>Week 3: North Indian Curries & Street Food</li>
+    <li>Week 4: South Indian Breakfast & Curries</li>
+    <li>Week 5: East Indian Cuisine & Sweets</li>
+    <li>Week 6: West Indian Cuisine & Snacks</li>
+    <li>Week 7: Indian Desserts & Beverages</li>
+    <li>Week 8: Fusion Indian Cooking + Final Project</li>
+  </ul>
+</section>
+
+<!-- LIVE SESSIONS -->
+<section class="live-section">
+  <h3 class="section-heading">
+    4. Live Sessions (Zoom/Google Meet for Q&amp;A).
+  </h3>
+
+  <div class="live-cards">
+    <div class="live-card">
+      <img src="Images/Google Meet lança novidades para recurso 'Levantar a mão'.png" alt="Zoom">
+    </div>
+
+    <div class="live-card">
+      <img src="Images/Descargar Vectores, Imágenes, Fotos y Videos Gratis.png" alt="Google Meet">
+    </div>
+  </div>
+</section>
+<!-- COMMUNITY GROUP -->
+<section class="community-section">
+  <h3 class="section-heading">
+    5. Community Group (WhatsApp, Discord, or Slack for student sharing)
+  </h3>
+
+  <!-- WHATSAPP BOX -->
+  <div class="community-box">
+    <h4>If using WhatsApp (best for small groups, &lt; 250 students)</h4>
+    <ul>
+      <li>Create a “Cooking Course Batch (Month–Year)” group.</li>
+      <li>Use broadcast lists for announcements.</li>
+      <li>Students share dish photos, ask questions.</li>
+      <li>Best for: casual learners, smaller class sizes.</li>
+    </ul>
+  </div>
+
+  <!-- DISCORD BOX -->
+  <div class="community-box">
+    <h4>If using Discord (best for large interactive communities)</h4>
+    <ul>
+      <li>Create a server with multiple channels, for example:</li>
+      <li><strong>#announcements</strong> → Instructor posts updates, weekly challenges</li>
+      <li><strong>#recipe-sharing</strong> → Students post photos of dishes</li>
+      <li><strong>#doubt-clearing</strong> → Questions &amp; answers</li>
+      <li><strong>#regional-food-talk</strong> → Cultural discussions</li>
+      <li><strong>#voice-class</strong> → Optional live Q&amp;A sessions</li>
+    </ul>
+  </div>
+
+  <!-- ENGAGEMENT IDEAS BOX -->
+  <div class="community-box">
+    <h4>Engagement Ideas for the Community</h4>
+    <ul>
+      <li>Weekly Cooking Challenge → e.g., “Best Paneer Dish of the Week”</li>
+      <li>Polls → “Which region’s cuisine should we explore next?”</li>
+      <li>Student Spotlight → Feature one student’s recipe weekly</li>
+      <li>Festive Specials → Onam Sadhya, Diwali Sweets, Eid Biryani challenges</li>
+      <li>Live Quick Tips → Instructor shares 5-min tips (video or text)</li>
+    </ul>
+  </div>
+</section>
+
+<!---->
+<footer class="footer-section">
+  <div class="footer-inner">
+
+    <!-- LOGO -->
+    <div class="footer-logo">
+      <img src="Images/flogo.png" alt="My Cooking My Style">
+    </div>
+
+    <!-- QUICK LINKS -->
+    <div class="footer-col">
+      <h3>Quick Links</h3>
+      <a href="#">Home</a>
+      <a href="#">About Us</a>
+      <a href="#">Explore Classes</a>
+      <a href="#">Pricing</a>
+      <a href="#">Testimonials</a>
+      <a href="#">Contact</a>
+    </div>
+
+    <!-- SUPPORT -->
+    <div class="footer-col">
+      <h3>Support</h3>
+      <a href="#">FAQs</a>
+      <a href="#">Help Center</a>
+      <a href="#">Terms & Conditions</a>
+      <a href="#">Privacy Policy</a>
+    </div>
+
+    <!-- CONTACT -->
+    <div class="footer-col">
+      <h3>Get in Touch</h3>
+      <p>Chennai, Guindy</p>
+      <p>91+3894827403</p>
+      <p>Nazer003@gmail.com</p>
+    </div>
+
+  </div>
+
+  <!-- BOTTOM LINKS -->
+  <div class="footer-bottom">
+    <span>Terms & Service</span>
+    <span>Privacy & Policy</span>
+  </div>
+</footer>
+
+
+<script>
+    const openVideo = document.getElementById("openVideo");
+const videoModal = document.getElementById("videoModal");
+const closeVideo = document.getElementById("closeVideo");
+const iframe = videoModal.querySelector("iframe");
+
+openVideo.addEventListener("click", () => {
+  videoModal.style.display = "flex";
+  iframe.src = "https://www.youtube.com/embed/cODuxAHrhrA?autoplay=1";
+});
+
+closeVideo.addEventListener("click", () => {
+  videoModal.style.display = "none";
+  iframe.src = "";
+});
+</script>
+</body>
+</html>

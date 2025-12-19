@@ -1,0 +1,93 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+body {
+  background: #000;
+  color: #fff;
+}
+
+/* MAIN LAYOUT */
+.success-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 20px;
+}
+
+/* TITLE */
+.success-page h1 {
+  font-size: 36px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+/* SUB TEXT */
+.sub-text {
+  font-size: 19px;
+  opacity: 0.85;
+  margin-bottom: 30px;
+}
+
+/* PLAN LABEL */
+.plan-text {
+  font-size: 18px;
+  margin-bottom: 16px;
+}
+
+/* PLAN CARD */
+.plan-card {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 18px 32px;
+  border-radius: 12px;
+  background: linear-gradient(90deg, #00c6ff, #9b00ff);
+  margin-bottom: 26px;
+  box-shadow: 0 8px 30px rgba(155,0,255,0.45);
+}
+
+/* CARD TEXT */
+.plan-name {
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.price {
+  font-size: 18px;
+  font-weight: 500;
+}
+
+/* PREMIUM BADGE */
+.premium {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.premium i {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 18px;
+  height: 18px;
+  background: #00e5ff;
+  color: #000;
+  border-radius: 50%;
+  font-style: normal;
+  font-size: 12px;
+}
+
+/* FOOTER TEXT */
+.footer-text {
+  font-size: 21px;
+  opacity: 0.8;
+}

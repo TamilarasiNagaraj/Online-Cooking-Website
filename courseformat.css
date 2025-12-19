@@ -1,0 +1,249 @@
+/* HERO IMAGE BELOW NAVBAR */
+.hero-image {
+  width: 100%;
+  margin-top: 0;
+}
+body{
+    font-family: 'Poppins', sans-serif;
+}
+.hero-image img {
+  width: 100%;
+  height: 380px;          /* adjust if needed */
+  object-fit: cover;
+  display: block;
+}
+
+.course-format {
+  background: #000;
+  color: #fff;
+  padding: 60px 40px;
+  font-family: 'Inter', sans-serif;
+}
+
+.course-title {
+  text-align: center;
+  font-size: 29px;
+  font-weight: 500;
+  margin-bottom: 30px;
+}
+
+.course-points {
+  max-width: 900px;
+  margin: 0 auto 40px;
+  line-height: 1.9;
+  font-size: 19px;
+}
+
+.course-points li {
+  margin-bottom: 8px;
+}
+
+.video-heading {
+  font-size: 18px;
+  font-weight: 500;
+  margin: 40px 0 20px 60px;
+}
+
+.video-thumb {
+  position: relative;
+  cursor: pointer;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.video-thumb img {
+  width: 100%;
+  display: block;
+}
+
+.play-btn {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.play-btn i {
+  background: red;
+  color: white;
+  font-size: 28px;
+  padding: 20px 22px;
+  border-radius: 50%;
+}
+
+/* MODAL */
+.video-modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.8);
+  z-index: 999;
+  justify-content: center;
+  align-items: center;
+}
+
+.video-box {
+  position: relative;
+  width: 80%;
+  max-width: 800px;
+}
+
+.video-box iframe {
+  width: 100%;
+  height: 450px;
+  border-radius: 10px;
+}
+
+.close-btn {
+  position: absolute;
+  top: -40px;
+  right: 0;
+  color: white;
+  font-size: 32px;
+  cursor: pointer;
+}
+.video-card {
+  width: 520px;      /* 🔹 controls image size */
+  margin: 0 auto;    /* center */
+  text-align: center;
+}
+
+.video-thumb img {
+  height: 300px;     /* 🔹 reduce image height */
+  object-fit: cover;
+  border-radius: 12px;
+}
+.video-link {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 8px 118px;
+
+  background: #fff;          /* white pill */
+  color: #1a73e8;            /* blue text */
+  font-size: 14px;
+  font-weight: 500;
+
+  border-radius: 5px;       /* rounded */
+  text-decoration: underline;
+}
+
+/* RECIPE CARDS */
+.recipe-cards-section {
+  background: #000;
+  padding: 60px 40px;
+  color: #fff;
+}
+
+.recipe-heading {
+  font-size: 19px;
+  font-weight: 500;
+  margin-bottom: 30px;
+  margin-left: 60px;
+}
+
+.recipe-cards-row {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+}
+
+.recipe-card {
+  background: #f5f5f5;
+  padding: 10px;
+  border-radius: 12px;
+  width: 260px;
+}
+
+.recipe-card img {
+  width: 100%;
+  height: 340px;
+  object-fit: cover;
+  border-radius: 10px;
+  display: block;
+}
+/* COMMON HEADING */
+.section-heading {
+  font-size: 18px;
+  font-weight: 500;
+  margin: 40px 0 20px 60px;
+  color: #fff;
+}
+
+/* WEEKLY CHALLENGES */
+.weekly-section {
+  background: #000;
+  padding: 20px 40px 40px;
+}
+
+.weekly-list {
+  max-width: 900px;
+  margin-left: 80px;
+  line-height: 1.9;
+  font-size: 19px;
+}
+
+.weekly-list li {
+  margin-bottom: 6px;
+  color: #fff;
+  margin-left: 180px;
+}
+
+/* LIVE SESSIONS */
+.live-section {
+  background: #000;
+  padding: 20px 40px 60px;
+}
+
+.live-cards {
+  display: flex;
+  justify-content: center;
+  gap: 60px;
+  margin-top: 30px;
+}
+
+.live-card {
+  background: #fff;
+  width: 260px;
+  height: 160px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.live-card img {
+  max-width: 140px;
+  height: auto;
+}
+/* COMMUNITY GROUP */
+.community-section {
+  background: #000;
+  padding: 40px 40px 70px;
+  font-family: 'Poppins', sans-serif;
+}
+
+.community-box {
+  background: #dad7d7;
+  color: #000;
+  border-radius: 14px;
+  padding: 24px 30px;
+  max-width: 900px;
+  margin: 25px auto;
+}
+
+.community-box h4 {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.community-box ul {
+  padding-left: 20px;
+  line-height: 1.8;
+  font-size: 15px;
+}
+
+.community-box li {
+  margin-bottom: 6px;
+}
